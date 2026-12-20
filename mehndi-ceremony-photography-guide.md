@@ -20,3 +20,8 @@ drop green 3% only if the venue LEDs have gone yellow.
 ## Timing note
 Full hands take 3-6 hours for one person. Give the photographer a second camera
 body and shoot details while the bride waits. Waiting is where the candids are.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

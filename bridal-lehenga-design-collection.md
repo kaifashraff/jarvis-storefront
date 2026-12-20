@@ -20,3 +20,8 @@ to the bodice and 30% of the skirt. Tell us the bride's comfort tolerance.
 Full Zardozi bridal: 60-90 karigar days. Book 5 months out; 3 months is a rush
 and we will charge rush rates or refuse. Manufacturing for 5000+ pieces/month
 capacity means we can be honest about which of these is actually available.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

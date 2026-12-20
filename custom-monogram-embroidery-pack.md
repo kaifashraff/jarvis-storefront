@@ -19,3 +19,8 @@ Approve or adjust. Two revision rounds included; a third is a new order.
 ## Limits
 Below 60 mm the interlace in Style C becomes a blob. We will say so rather than
 take the money.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

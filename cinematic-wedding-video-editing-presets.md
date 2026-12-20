@@ -20,3 +20,8 @@ For the father's speech and any real-tears moment. Presets flatter; truth sells.
 - Teaser (60-90s): cold open on the first look, no titles until 0:20.
 ## Known limits
 These are colour looks, not stabilisation or exposure rescue. Shoot it right.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

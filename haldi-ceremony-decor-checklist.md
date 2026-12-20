@@ -22,3 +22,8 @@ backdrop is the only thing that cannot be fixed after guests arrive.
 ## The bridge cover
 Turmeric stains bridal jewellery and white cotton permanently. Keep a cotton
 cloth over the jewellery tray until the ceremony actually starts.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

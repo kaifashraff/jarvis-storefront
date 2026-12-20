@@ -18,3 +18,8 @@ Left behind: anything fragile, anything bulky, anything that needs batteries.
 ## The one skip
 Avoid gifts that require a wall. Photo frames look generous and go in a box
 under the bed. Give the same money as a better sweet.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

@@ -18,3 +18,8 @@ Keep one joke. Place it third-from-last.
 - Pause after line 1. Let the room laugh or cry before continuing.
 ## Honest limit
 No model knows your partner. It writes the scaffolding; the memory has to be yours.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

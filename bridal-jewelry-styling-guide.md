@@ -19,3 +19,8 @@ the pheras — nobody notices and the photos from the second half are better.
 ## Kit for the day
 Medical tape for the jhumka hook, spare hooks, a small cloth for gold, a safety
 pin in the blouse, and a ziplock for anything removed.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

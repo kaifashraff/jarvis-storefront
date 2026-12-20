@@ -23,3 +23,8 @@ Reels outperform at 20:30; carousels at 08:00.
 ## The rule
 A calendar is not a content strategy. If 3 posts in a row say the same thing,
 delete one. Consistency beats volume; specificity beats both.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

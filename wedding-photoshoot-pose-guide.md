@@ -62,3 +62,8 @@
 - 85mm f/1.8 for portraits; 35mm for blocks 5 and 10.
 - Shoot block 3 last if light is fading — it survives flat light best.
 - Bounce a white card under the chin when the dupatta is at the jaw.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

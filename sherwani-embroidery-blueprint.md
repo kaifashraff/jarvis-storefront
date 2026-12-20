@@ -18,3 +18,8 @@ Placket: Zardozi raised. Collar: flat satin + sequin accent. Yoke: Aari.
 Cuff: dori. Hem: single-line satin. Chest: one Zardozi medallion only.
 ## Production
 8-14 karigar days per sherwani depending on density. Standard delivery 21 days.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

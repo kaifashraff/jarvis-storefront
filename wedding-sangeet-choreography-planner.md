@@ -18,3 +18,8 @@ Line 5 for family chorus. V-shape for the climax. Circle for the last 16 counts
 ## The one honest note
 Guests remember two things: whether you had fun, and whether it ended clean.
 Choreograph the ending harder than the opening.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.

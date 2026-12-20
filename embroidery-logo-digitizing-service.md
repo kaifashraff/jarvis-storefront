@@ -21,3 +21,8 @@ or a curved sleeve — curvature changes the stitch density.
 ## Limits stated honestly
 Gradients and drop shadows do not survive embroidery. We convert them to a
 stitch approximation and send you a proof before stitching.
+
+---
+
+**Pasand aaya? Custom kaam karwana hai?** WhatsApp karo: [wa.me/919987314177](https://wa.me/919987314177) — LAQAB Karkhana, Ahmedabad.
+5,000+ pieces/month · 100+ clients across 15 cities. Zari · Zardozi · Aari.
