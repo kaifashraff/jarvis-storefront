@@ -1,7 +1,7 @@
 {
  "last_updated": "2026-12-17T02:20:00+05:30",
  "storefront": "C:\\Users\\ADMIN\\.hermes\\sales\\money-engine\\products\\index.html",
- "product_count": 49,
+ "product_count": 44,
  "products": [
   {
    "id": "prod-0001",
@@ -225,8 +225,8 @@
    "category": "Digital",
    "price": "₹449",
    "file_exists": true,
-   "file_size_bytes": 756,
-   "file": "bridal-mehndi-design-pack.md"
+   "file_size_bytes": 1225,
+   "file": "digital-ruffle-designs.md"
   },
   {
    "id": "prod-0026",
@@ -275,51 +275,6 @@
   },
   {
    "id": "prod-0031",
-   "title": "Mini Brand Kit — Logo + Palette + Font Guide",
-   "category": "Digital",
-   "price": "₹499",
-   "file_exists": true,
-   "file_size_bytes": 659,
-   "file": "mini-brand-kit.html"
-  },
-  {
-   "id": "prod-0032",
-   "title": "AI Video Prompt Pack — 100 Cinematic Prompts",
-   "category": "Digital",
-   "price": "₹299",
-   "file_exists": true,
-   "file_size_bytes": 881,
-   "file": "ai-video-prompt-pack.md"
-  },
-  {
-   "id": "prod-0033",
-   "title": "Faceless Channel Kit — 30 Viral Video Scripts",
-   "category": "Digital",
-   "price": "₹349",
-   "file_exists": true,
-   "file_size_bytes": 779,
-   "file": "faceless-channel-kit.md"
-  },
-  {
-   "id": "prod-0034",
-   "title": "Canva Template Bundle — 50 Social Templates",
-   "category": "Digital",
-   "price": "₹249",
-   "file_exists": true,
-   "file_size_bytes": 660,
-   "file": "canva-template-bundle.html"
-  },
-  {
-   "id": "prod-0035",
-   "title": "AI Automation Prompts — 50 Workflow Prompts",
-   "category": "Digital",
-   "price": "₹299",
-   "file_exists": true,
-   "file_size_bytes": 782,
-   "file": "ai-automation-prompts.md"
-  },
-  {
-   "id": "prod-0036",
    "title": "Mini Brand Kit — Logo + Palette + Font Guide",
    "category": "Digital",
    "price": "₹499",
