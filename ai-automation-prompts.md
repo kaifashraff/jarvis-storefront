@@ -1,4 +1,7 @@
 # 🤖 AI Automation Prompts — 50 Workflow Prompts
+
+**50 AI prompt jo kaam se kaam bachaye — email, research, content aur data, sab ek jagah.**
+
 ### For ChatGPT, Claude & Gemini | Business Automation
 
 > **Automate your embroidery business:** wa.me/919987314177

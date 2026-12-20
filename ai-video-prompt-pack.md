@@ -1,4 +1,7 @@
 # 🎬 AI Video Prompt Pack — 100 Cinematic Prompts
+
+**100 video prompt — Kling, Runway, Sora, Hailuo ke liye. Product close-up se brand story tak, copy-paste karo.**
+
 ### For Kling, Runway, Sora, Hailuo | Product & Brand Videos
 
 > **Need custom embroidery videos?** wa.me/919987314177

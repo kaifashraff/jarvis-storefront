@@ -1,4 +1,7 @@
 # 🧰 Wedding Emergency Kit Checklist
+
+**Shaadi ke din ka emergency kit — safety pin se lekar stain remover tak, jo cheez kaam aati hai.**
+
 ### Be Ready for Any Mishap | For Brides & Grooms
 
 > **Emergency stitching & embroidery fixes:** wa.me/919987314177

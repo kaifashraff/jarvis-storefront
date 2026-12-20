@@ -1,4 +1,7 @@
 # 🖼️ Photo-to-Embroidery Artwork Guide
+
+**Photo se embroidery banwane se pehle yeh padho — kaunsi file theek hai aur kaunsi ganda output degi.**
+
 ### Prep Art for Digitizing | For Brands & Artisans
 
 > **Send us your artwork for digitizing:** wa.me/919987314177

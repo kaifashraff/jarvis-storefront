@@ -1,4 +1,7 @@
 # 🚀 Embroidery Business Startup Blueprint
+
+**Embroidery ka kaam shuru karne ka poora plan — machine kaunsa lein, kya kya chahiye, kitna paisa lagega.**
+
 ### Launch Your Own Studio | Home-Based to Commercial
 
 > **Custom digitizing & embroidery:** wa.me/919987314177

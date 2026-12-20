@@ -1,4 +1,7 @@
 # 📱 Instagram Reel Algorithm Guide 2026
+
+**2026 mein Reel kaise chalegi — watch time, save, share. Apna embroidery kaam Reels pe dikhane ke liye.**
+
 ### Crack the Algorithm | For Embroidery & Wedding Brands
 
 > **Showcase your embroidery on Reels:** wa.me/919987314177

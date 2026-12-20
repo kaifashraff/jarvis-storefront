@@ -1,4 +1,7 @@
 # 📺 Faceless Channel Kit — 30 Viral Video Scripts
+
+**Bina chehra dikhaye channel chalao — 30 script, hook se CTA tak, har video ka structure taiyaar.**
+
 ### For YouTube Shorts, TikTok & Reels | AI-Generated Visuals
 
 > **Grow your brand with video:** wa.me/919987314177

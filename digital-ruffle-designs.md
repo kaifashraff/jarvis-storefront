@@ -1,4 +1,7 @@
 # 🎀 Digital Ruffle & Frill Design Pack
+
+**Lehenga ke ghera aur dupatta kinari ke liye ruffle design — 10 ready pattern, digitizing ke liye taiyaar.**
+
 ### 10 Ready-to-Sew Patterns | Lehenga & Dupatta
 
 > **Custom ruffle digitizing:** wa.me/919987314177

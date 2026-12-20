@@ -1,5 +1,8 @@
 # 🧵 Embroidery Stitch Mastery Guide — 20 Must-Know Stitches
 
+**20 zaroori stitch — haath aur machine dono ke. Kab kaunsa use karna hai, aur kaunsi galti kapda kharab karti hai.**
+
+
 ### From Basic to Bridal | Illustrated Reference for Artisans & Hobbyists
 
 > **Pro digitizing & custom work:** wa.me/919987314177

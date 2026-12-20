@@ -1,4 +1,7 @@
 # 🎨 Embroidery Thread Color Master Guide
+
+**Thread ka colour kaise choose karein — kaunse combination chalte hain aur kaunse bhaddi lagte hain, HEX code ke saath.**
+
 ### 200+ Color Combinations | Indian Embroidery
 
 > **Custom color matching & digitizing:** wa.me/919987314177

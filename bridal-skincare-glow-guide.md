@@ -1,4 +1,7 @@
 # ✨ Bridal Skincare & Pre-Wedding Glow Guide
+
+**Shaadi se 12 hafte pehle ka skincare plan — week-by-week, kya karna hai aur kya nahi.**
+
 ### 12-Week Radiance Timeline | For Indian Brides
 
 > **Bridal lehenga & embroidery consultations:** wa.me/919987314177

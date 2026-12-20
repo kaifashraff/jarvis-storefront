@@ -1,4 +1,7 @@
 # 💰 Embroidery Pricing & Cost Guide
+
+**Stitch count se price kaise nikalte hain — formula, cost calculator aur ready slabs. Bulk aur shaadi ke order quote karne ke liye.**
+
 ### Never Undercharge Again | Indian Market
 
 > **Custom digitizing & embroidery:** wa.me/919987314177

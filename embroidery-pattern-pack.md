@@ -1,4 +1,7 @@
 # 🌸 Embroidery Pattern Pack — 5 Printable Motif Templates
+
+**5 traditional motif — kairi, phool, jaal, kinari, butti. Print karo, digitizing ke liye reference ki tarah use karo.**
+
 ### Traditional Indian Motifs for Digitizing Reference
 
 > **Get custom digitizing:** wa.me/919987314177

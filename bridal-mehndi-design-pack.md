@@ -1,4 +1,7 @@
 # 🎨 Bridal Mehndi Design Pack — 12 Full-Hand Motifs
+
+**12 dulhan ke mehndi design — traditional, Arabic aur naya style. Print karo ya client ko preview dikhao.**
+
 ### Traditional + Arabic + Contemporary Styles
 
 > **Book a mehndi artist:** wa.me/919987314177
